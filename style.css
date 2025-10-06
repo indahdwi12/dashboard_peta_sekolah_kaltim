@@ -1,0 +1,86 @@
+/* 🌿 Tema Dashboard Persebaran Sekolah Kaltim */
+body {
+  margin: 0;
+  font-family: "Poppins", Arial, sans-serif;
+  background-color: #f3f4f6; /* abu-abu muda lembut */
+  color: #1f2937; /* abu gelap elegan */
+}
+
+/* 🌊 Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(90deg, #1e3a8a, #2563eb); /* gradasi biru laut */
+  color: white;
+  padding: 12px 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+/* 🌍 Logo Judul */
+.navbar .logo {
+  font-size: 1.3rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+/* 📋 Menu Utama */
+.navbar .menu {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar .menu li {
+  margin: 0 8px;
+}
+
+.navbar .menu a {
+  color: white;
+  text-decoration: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.navbar .menu a:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  transform: scale(1.05);
+}
+
+/* 📱 Tombol Toggle Menu (Mobile) */
+.navbar .menu-toggle {
+  display: none;
+  font-size: 1.8rem;
+  cursor: pointer;
+}
+
+/* 🌈 Responsif */
+@media (max-width: 768px) {
+  .navbar .menu {
+    flex-direction: column;
+    display: none;
+    width: 100%;
+    background: linear-gradient(180deg, #1e3a8a, #2563eb);
+    padding: 10px 0;
+  }
+
+  .navbar .menu.active {
+    display: flex;
+  }
+
+  .navbar .menu li {
+    margin: 10px 0;
+    text-align: center;
+  }
+
+  .navbar .menu-toggle {
+    display: block;
+  }
+}
